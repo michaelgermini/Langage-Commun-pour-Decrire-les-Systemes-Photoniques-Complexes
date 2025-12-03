@@ -1,0 +1,32 @@
+# Fichiers système
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Éditeurs
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Fichiers temporaires
+*.tmp
+*.log
+*.bak
+
+# Fichiers de build (si applicable)
+build/
+dist/
+*.pyc
+__pycache__/
+
+# Fichiers sensibles
+.env
+*.key
+*.pem
+
+# Fichiers de sauvegarde
+*.orig
+*.rej
+
