@@ -3,7 +3,7 @@
 Thumbs.db
 desktop.ini
 
-# Éditeurs
+# Éditeurs et IDE
 .vscode/
 .idea/
 *.swp
@@ -14,19 +14,39 @@ desktop.ini
 *.tmp
 *.log
 *.bak
+*.cache
 
-# Fichiers de build (si applicable)
+# Fichiers de compilation et build
 build/
 dist/
-*.pyc
-__pycache__/
+*.pdf
+*.docx
+*.tex.bak
+
+# Environnements virtuels
+venv/
+.env
+.env.local
 
 # Fichiers sensibles
-.env
 *.key
 *.pem
+secrets.json
 
-# Fichiers de sauvegarde
+# Sauvegardes et archives
 *.orig
 *.rej
+*.zip
+*.tar.gz
 
+# Fichiers spécifiques à la documentation
+*.aux
+*.bbl
+*.blg
+*.fdb_latexmk
+*.fls
+*.synctex.gz
+*.toc
+
+# Node modules (si utilisation de docsify ou autres outils)
+node_modules/
